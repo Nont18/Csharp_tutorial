@@ -378,6 +378,7 @@ Console.WriteLine("Number of vowels = {0}", vowels);
 Console.WriteLine("Number of alphabets = {0}", alphabets);
 
 
+// Hollow Square Star Pattern Display Program
 
 int i = 0;
 int j = 0;
@@ -387,12 +388,54 @@ int iteration = Convert.ToInt32(Console.ReadLine());
 
 Console.WriteLine("Output");
 
-for (i = 0; i <= iteration/2; i++)
+for (i = 1; i <= iteration; i++)
 {
-    Console.WriteLine(new string('*', iteration));
-    for(j = 0; j <= i-1; j++)
+    for(j = 1; j <= iteration; j++)
     {
-        Console.WriteLine(new string(' ', iteration));
+        if(i == 1 || i == iteration || j == 1 || j == iteration)
+        {
+            Console.Write('*');
+        }
+        else
+        {
+            Console.Write(' ');
+        }
     }
-    // Console.WriteLine(new string('*', iteration));
+    Console.WriteLine();
 }
+
+
+
+// Modified Hollow Square Star Pattern Display Program
+
+int i = 0;
+int j = 0;
+
+Console.Write("Enter number of rows: ");
+int rows = Convert.ToInt32(Console.ReadLine());
+Console.Write("Enter number of columns: ");
+int columns = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine("Output");
+
+for (i = 1; i <= rows; i++)
+{
+    for(j = 1; j <= columns; j++)
+    {
+        if(i == 1 || i == rows || j == 1 || j == columns)
+        {
+            Console.Write('*');
+        }
+        else
+        {
+            Console.Write(' ');
+        }
+    }
+    Console.WriteLine();
+}
+
+
+
+
+
+
