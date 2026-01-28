@@ -1,0 +1,15 @@
+C:\Users\araya\Desktop\C#\SampleConsole\bin\Debug\net6.0\SampleConsole.exe
+C:\Users\araya\Desktop\C#\SampleConsole\bin\Debug\net6.0\SampleConsole.deps.json
+C:\Users\araya\Desktop\C#\SampleConsole\bin\Debug\net6.0\SampleConsole.runtimeconfig.json
+C:\Users\araya\Desktop\C#\SampleConsole\bin\Debug\net6.0\SampleConsole.dll
+C:\Users\araya\Desktop\C#\SampleConsole\bin\Debug\net6.0\SampleConsole.pdb
+C:\Users\araya\Desktop\C#\SampleConsole\obj\Debug\net6.0\SampleConsole.csproj.AssemblyReference.cache
+C:\Users\araya\Desktop\C#\SampleConsole\obj\Debug\net6.0\SampleConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\araya\Desktop\C#\SampleConsole\obj\Debug\net6.0\SampleConsole.AssemblyInfoInputs.cache
+C:\Users\araya\Desktop\C#\SampleConsole\obj\Debug\net6.0\SampleConsole.AssemblyInfo.cs
+C:\Users\araya\Desktop\C#\SampleConsole\obj\Debug\net6.0\SampleConsole.csproj.CoreCompileInputs.cache
+C:\Users\araya\Desktop\C#\SampleConsole\obj\Debug\net6.0\SampleConsole.dll
+C:\Users\araya\Desktop\C#\SampleConsole\obj\Debug\net6.0\refint\SampleConsole.dll
+C:\Users\araya\Desktop\C#\SampleConsole\obj\Debug\net6.0\SampleConsole.pdb
+C:\Users\araya\Desktop\C#\SampleConsole\obj\Debug\net6.0\SampleConsole.genruntimeconfig.cache
+C:\Users\araya\Desktop\C#\SampleConsole\obj\Debug\net6.0\ref\SampleConsole.dll
